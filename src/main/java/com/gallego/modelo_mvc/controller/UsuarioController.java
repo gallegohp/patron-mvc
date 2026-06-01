@@ -40,4 +40,12 @@ public class UsuarioController {
 
         return "redirect:/usuarios";
     }
+
+    @PostMapping("/eliminar/{id}")
+    public String eliminarUsuario(@PathVariable Long id) {
+
+        usuarioService.eliminar(id);
+
+        return "redirect:/usuarios";
+    }
 }

@@ -25,4 +25,8 @@ public class UsuarioService {
         usuario.setId((long) (usuarios.size() + 1));
         usuarios.add(usuario);
     }
+
+    public void eliminar(Long id) {
+        usuarios.removeIf(usuario -> usuario.getId().equals(id));
+    }
 }
